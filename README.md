@@ -24,3 +24,9 @@ access the basic functions of the Customer/Contributor role. They have a respons
 make sure the emulator and game downloads aren’t corrupted while making sure the 
 manuals are labeled correctly. They can also delete message boards that get too rowdy or 
 ban customers that are rowdy themselves.
+
+Folder Overview
+
+• Design Doc: This folder is where you'll find the design doc for this repository explaining what the project is all about, who's on the team, user roles, detailed use cases, and more.
+
+• SQL Code: This is where you'll find all the code related to this project. The order in which to use the code goes as follows, Vimm'sLair_Create_Tables, Vimm'sLair_Insert_Tables,  
