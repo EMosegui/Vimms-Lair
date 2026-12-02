@@ -1,5 +1,6 @@
 # Vimms-Lair
 Database Overview 
+
 • This database serves as a simple way to parse through the many different video game 
 systems, their games, and the emulators used to relive them in today’s day and age. 
 
