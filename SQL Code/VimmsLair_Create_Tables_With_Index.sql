@@ -20,6 +20,7 @@ PRIMARY KEY(console_name1)
 
 CREATE INDEX idx_vault_manufacturer ON Vault (manufacuturer);
 CREATE INDEX idx_vault_release_year ON Vault (release_year);
+CREATE INDEX idx_console_name1 ON Vault (console_name1);
 
 CREATE TABLE FAQ (
 message_board VARCHAR(50) NOT NULL,
